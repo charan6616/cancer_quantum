@@ -1,0 +1,3 @@
+PCA - priciple component analysis
+    compressing data set to fit the quantum requirement
+
